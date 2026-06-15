@@ -1,26 +1,30 @@
-# Blok 2 – Střih videa (DaVinci Resolve)
+# Blok 2 – Střih videa (Adobe Premiere Pro)
 
 ## Cíl
 
-Chtěl jsem natočit a sestříhat krátké video dokumentující jeden den ve škole – od příchodu ráno přes hodiny až po odchod. Video mělo mít dokumentární charakter bez komentáře, jen s hudbou a občasným titulkem.
+Chtěl jsem se naučit pracovat v programu Adobe Premiere Pro a vytvořit vlastní krátké Reels video na Instagram. Cílem bylo natočit vlastní záběry, sestříhat je do dynamického videa, přidat hudbu, efekty a titulky tak, aby výsledné video působilo moderně a zaujalo diváky na sociálních sítích.
 
 ---
 
 ## Postup
 
-Natáčel jsem telefonem po dobu dvou dnů (první den nevyšlo osvětlení v učebně). Záběry jsem importoval do DaVinci Resolve, rozdělil do Binů podle části dne a pak sestavoval timeline v Edit page.
+Nejprve jsem si natočil vlastní video pomocí mobilního telefonu. Snažil jsem se pořídit více různých záběrů z různých úhlů, abych měl při střihu dostatek materiálu.
 
-Střih jsem dělal na rytmus hudby – nejdřív jsem si označil beaty v audio stopě a pak záběry ořezával tak, aby střihy padaly přibližně na přechody. Zvuk z natáčení jsem ztlumil (školní hluk), ponechal jen pár záběrů se srozumitelným dialogem, kde jsem přidat Noise Reduction ve Fairlight page.
+Následně jsem všechny natočené soubory importoval do programu Adobe Premiere Pro. Vytvořil jsem nový projekt a jednotlivé klipy si uspořádal do složek pro lepší orientaci.
 
-Titulky jsem přidal jako Text+ v Edit page – název lokace vždy na začátku nové části dne.
+V Edit Timeline jsem začal sestavovat výsledné video. Nepovedené části záběrů jsem odstranil pomocí nástroje Razor Tool a jednotlivé klipy jsem zkracoval funkcí Trim. Poté jsem záběry poskládal za sebe tak, aby na sebe logicky navazovaly.
 
+Do videa jsem přidal hudbu a střih přizpůsoboval rytmu skladby. V některých částech jsem použil jednoduché přechody a efekty pro plynulejší návaznost scén. Také jsem upravoval velikost záběrů (Scale), jejich pozici (Position) a přidával zoom efekty pomocí Keyframů.
+
+Nakonec jsem doplnil titulky a provedl základní úpravy barev a jasu. Hotové video jsem exportoval pomocí kodeku H.264 ve formátu MP4.
 ---
 
 ## Výstupy
 
-- Exportovaný soubor `skola_den.mp4` (H.264, 1920×1080, 25 fps)
-- Délka videa: 3 minuty 12 sekund
-- Ukázka timeline:
+- Exportované video ve formátu MP4
+- Rozlišení 1920 × 1080 (Full HD)
+- Snímková frekvence 25 FPS
+- Projekt vytvořený v Adobe Premiere Pro
 
 ![strih videa](../assets/images/strih.png)
 
@@ -28,18 +32,16 @@ Titulky jsem přidal jako Text+ v Edit page – název lokace vždy na začátku
 
 ## Reflexe
 
-Video se mi líbí – rytmický střih s hudbou dává energii i nudným záběrům z chodby. Nejtěžší bylo natáčení: naučil jsem se, že protisvětlo (okno za objektem) záběr zničí. Druhý den jsem záměrně chodil natáčet do prostor, kde bylo světlo z boku nebo zepředu. Zvuk byl problém – školní prostředí je hlučné. Příště bych zvážil klopový mikrofon pro záběry s konkrétními osobami. DaVinci Resolve byl zpočátku matoucí (hodně stránek a panelů), ale jakmile jsem pochopil základní flow Media → Edit → Deliver, šlo to rychle.
+Při práci jsem se naučil základní orientaci v programu Adobe Premiere Pro a pochopil princip práce s timeline. Nejvíce mě bavilo vytváření efektů, přechodů a práce s hudbou. Ze začátku bylo složitější orientovat se v jednotlivých panelech programu, ale postupně jsem si na prostředí zvykl.
+
+Zjistil jsem, že kvalitní natočený materiál výrazně usnadňuje následný střih. Také jsem si vyzkoušel práci s keyframy, díky kterým lze vytvářet plynulé animace a zoom efekty. Do budoucna bych chtěl více procvičit color grading a pokročilé přechody.
 
 ---
 
 ## Teoretické pozadí (stručně)
 
-Video je sekvence snímků přehrávaných rychlostí 25 fps – mozek vnímá plynulý pohyb. Střih je výběr a řazení záběrů do výsledného vyprávění. DaVinci Resolve pracuje s timeline, kde na stopách leží videoklipy a zvukové záznamy. Export generuje výsledný soubor komprimovaný kodekem H.264. Podrobnosti v `teorie.md`.
+Video je tvořeno sérií snímků (framů), které se přehrávají rychle za sebou. Standardní snímková frekvence pro běžná videa je 25 FPS. Střih videa spočívá ve výběru, úpravě a uspořádání jednotlivých záběrů na timeline.
+
+Adobe Premiere Pro umožňuje pracovat s videem, zvukem, efekty a titulky v jednom projektu. Po dokončení práce se video exportuje do výsledného souboru, nejčastěji ve formátu MP4 s kodekem H.264, který nabízí dobrý poměr mezi kvalitou a velikostí souboru.
 
 ---
-
-## Zdroje
-
-- [https://www.blackmagicdesign.com/products/davinciresolve/training](https://www.blackmagicdesign.com/products/davinciresolve/training) – oficiální výukové materiály
-- [https://www.youtube.com/@CaseyFaris](https://www.youtube.com/@CaseyFaris) – Casey Faris, přehledné tutoriály DaVinci
-- [https://freemusicarchive.org/](https://freemusicarchive.org/) – hudba pod CC licencí použitá ve videu
