@@ -25,9 +25,7 @@ Další věcí, kterou jsem se naučil, bylo používání základních efektů 
 ---
 
 ```
-## Slovníček
-
----
+Slovníček
 
 Timeline
 Časová osa, kde skládáš video a zvuk. Na timeline uspořádáváš jednotlivé klipy, obrázky a zvukové stopy podle času.
