@@ -16,7 +16,6 @@ V Edit Timeline jsem začal sestavovat výsledné video. Nepovedené části zá
 
 Do videa jsem přidal hudbu a střih přizpůsoboval rytmu skladby. V některých částech jsem použil jednoduché přechody a efekty pro plynulejší návaznost scén. Také jsem upravoval velikost záběrů (Scale), jejich pozici (Position) a přidával zoom efekty pomocí Keyframů.
 
-Nakonec jsem doplnil titulky a provedl základní úpravy barev a jasu. Hotové video jsem exportoval pomocí kodeku H.264 ve formátu MP4.
 ---
 
 ## Výstupy
