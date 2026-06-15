@@ -24,99 +24,162 @@ Další věcí, kterou jsem se naučil, bylo používání základních efektů 
 
 ---
 
+```
 ## Slovník pojmů
 
 ---
 
-**Frame (snímek)**
-Jeden statický obraz ve videu. Video je sekvence framů přehrávaných rychle za sebou.
+**Timeline**  
+Časová osa, kde skládáš video a zvuk. Na timeline uspořádáváš jednotlivé klipy, obrázky a zvukové stopy podle času.
 
 ---
 
-**FPS (Frames Per Second)**
-Počet snímků za sekundu. 24 fps = filmový standard. 25 fps = evropský broadcast (PAL). Vyšší FPS = plynulejší pohyb.
+**Sequence**  
+Konkrétní projektová sestava videa. Obsahuje uspořádání všech klipů, efektů a zvuků na timeline.
 
 ---
 
-**Rozlišení**
-Počet pixelů v obrazu. HD = 1280×720, Full HD = 1920×1080, 4K = 3840×2160. Vyšší rozlišení = více detailů, větší soubory.
+**Clip**  
+Video, obrázek nebo zvuk vložený do projektu. Základní stavební prvek každého videa.
 
 ---
 
-**Codec**
-Algoritmus komprimující video soubor. H.264 je nejpoužívanější – dobrý poměr kvality a velikosti. H.265 je modernější a efektivnější, ale náročnější na výkon.
+**Track**  
+Vrstva na timeline určená pro video nebo audio. Více stop umožňuje kombinovat několik záběrů nebo zvuků současně.
 
 ---
 
-**Timeline**
-Časová osa v střihovém programu. Na stopách leží videoklipy a zvukové záznamy seřazené v čase.
+**Playhead**  
+Ukazatel aktuální pozice ve videu. Zobrazuje místo, kde se právě nachází přehrávání nebo editace.
 
 ---
 
-**Clip**
-Jeden nahraný záběr – zdrojový soubor z kamery nebo telefonu.
+**Keyframe**  
+Bod na timeline, ve kterém se mění hodnota efektu nebo animace. Umožňuje vytvářet pohyb, změny velikosti či průhlednosti.
 
 ---
 
-**Bin**
-Složka v DaVinci Resolve pro organizaci importovaných záběrů. Pomáhá udržet projekt přehledný, zvláště při více dnech natáčení.
+**Effect Controls**  
+Panel obsahující nastavení efektů a vlastností vybraného klipu. Slouží k úpravě pozice, velikosti, průhlednosti a dalších parametrů.
 
 ---
 
-**Cut**
-Základní střih – přímé navázání jednoho záběru na druhý bez přechodu. Nejčastěji používaný střih.
+**Effects**  
+Knihovna efektů a úprav, které lze aplikovat na video nebo zvuk. Pomáhají vylepšit vzhled či funkčnost záběru.
 
 ---
 
-**Dissolve (prolínačka)**
-Přechod mezi záběry, kde jeden plynule přechází do druhého. Evokuje plynutí času nebo změnu místa.
+**Transition (přechod)**  
+Plynulý přechod mezi dvěma klipy. Používá se pro změkčení střihu nebo zdůraznění změny času či místa.
 
 ---
 
-**Transition (přechod)**
-Vizuální efekt při střihu. Přechody mají dramaturgický důvod – nepoužívám je jen proto, aby to „vypadalo zajímavě".
+**Cut (střih)**  
+Základní způsob spojení dvou záběrů bez použití přechodu. Nejčastěji používaná technika střihu.
 
 ---
 
-**B-roll**
-Doplňkové záběry bez hlavního subjektu, vkládané pro ilustraci. V dokumentu jsou B-rollem záběry prostředí, detaily, ruky pracující atd.
+**Trim**  
+Zkrácení začátku nebo konce klipu bez odstranění celého souboru z projektu.
 
 ---
 
-**Diegetický zvuk**
-Zvuk pocházející ze scény, který by postavy ve scéně slyšely (hlasy, kroky, hluk prostředí).
+**Razor Tool**  
+Nástroj určený k rychlému rozdělení klipu na více částí přímo na timeline.
 
 ---
 
-**Nediegetický zvuk**
-Zvuk přidaný v postprodukci, který postavy ve scéně neslyší (hudba na pozadí, komentář).
+**Opacity**  
+Průhlednost objektu nebo klipu. Nižší hodnota znamená větší průhlednost.
 
 ---
 
-**Noise Reduction**
-Funkce v audio editoru odstraňující konstantní šum záznamu (bzučení, šum mikrofonu). Analyzuji profil šumu z tichého místa a odečtu ho od celé stopy.
+**Scale**  
+Změna velikosti objektu nebo videa. Umožňuje přiblížení nebo zmenšení záběru.
 
 ---
 
-**G-code (Deliver)**
-V kontextu DaVinci – Deliver page generuje výsledný video soubor z timeline podle zvoleného nastavení (rozlišení, kodek, bitrate).
+**Position**  
+Určuje umístění objektu na obrazovce pomocí souřadnic.
 
 ---
 
-**H.264**
-Nejpoužívanější video kodek. Ukládá video jako MP4 soubor s dobrou kvalitou a přiměřenou velikostí. Podporují ho všechny platformy a zařízení.
+**Rotation**  
+Otočení objektu kolem jeho osy. Používá se pro úpravu orientace záběru nebo grafiky.
 
 ---
 
-**Bitrate**
-Datový tok videa – kolik dat se přenáší za sekundu (Mbps). Vyšší bitrate = lepší kvalita, větší soubor.
+**Frame Rate (FPS)**  
+Počet snímků zobrazených za jednu sekundu videa. Vyšší FPS vytváří plynulejší pohyb.
 
 ---
 
-**Color grading**
-Umělecká úprava barev záběrů pro vytvoření konzistentní vizuální nálady. Liší se od color correction, kde jen opravuji technické chyby (špatná expozice, vyvážení bílé).
+**Resolution (rozlišení)**  
+Počet pixelů tvořících obraz videa. Například Full HD má rozlišení 1920 × 1080 pixelů.
 
 ---
+
+**Render**  
+Proces výpočtu efektů a úprav pro plynulé přehrávání nebo přípravu videa k exportu.
+
+---
+
+**Export**  
+Finální uložení projektu do výsledného video souboru určeného ke sdílení nebo publikování.
+
+---
+
+**Import**  
+Nahrání videozáznamů, obrázků nebo zvuků do projektu pro další zpracování.
+
+---
+
+**Project**  
+Hlavní pracovní prostor obsahující všechny soubory, sekvence a nastavení daného videoprojektu.
+
+---
+
+**Bin**  
+Složka sloužící k organizaci souborů v projektu. Pomáhá udržovat přehled při práci s větším množstvím materiálů.
+
+---
+
+**Audio**  
+Zvuková stopa obsahující mluvené slovo, hudbu nebo zvukové efekty.
+
+---
+
+**Video**  
+Obrazová stopa obsahující videozáznamy, obrázky nebo grafické prvky.
+
+---
+
+**Marker**  
+Značka umístěná na timeline pro poznámky, orientaci nebo označení důležitých míst ve videu.
+
+---
+
+**Workspace**  
+Rozložení panelů a nástrojů programu přizpůsobené konkrétnímu typu práce.
+
+---
+
+**Snap**  
+Funkce automatického přichycení klipů k sobě nebo k určitým bodům na timeline pro přesnější střih.
+
+---
+
+**Zoom**  
+Přiblížení nebo oddálení zobrazení timeline. Usnadňuje detailní i celkový pohled na projekt.
+
+---
+
+**Drag**  
+Tažení objektu myší z jednoho místa na druhé. Používá se při přesouvání klipů, efektů nebo souborů.
+
+---
+```
+
 
 ## Zdroje
 
