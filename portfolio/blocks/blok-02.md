@@ -45,3 +45,8 @@ Video je tvořeno sérií snímků (framů), které se přehrávají rychle za s
 Adobe Premiere Pro umožňuje pracovat s videem, zvukem, efekty a titulky v jednom projektu. Po dokončení práce se video exportuje do výsledného souboru, nejčastěji ve formátu MP4 s kodekem H.264, který nabízí dobrý poměr mezi kvalitou a velikostí souboru.
 
 ---
+
+## Zdroje
+- Youtube
+- AI
+- Premier Pro (tutorials)
