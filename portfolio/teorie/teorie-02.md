@@ -27,7 +27,7 @@ Další věcí, kterou jsem se naučil, bylo používání základních efektů 
 ---
 ![strih videa](../assets/images/nic.png)
 
-```
+
 Slovníček
 
 Timeline
@@ -119,7 +119,7 @@ Přiblížení nebo oddálení zobrazení timeline. Usnadňuje detailní i celko
 
 Drag
 Tažení objektu myší z jednoho místa na druhé. Používá se při přesouvání klipů, efektů nebo souborů.
-```
+
 
 
 ## Zdroje
