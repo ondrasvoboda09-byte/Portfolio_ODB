@@ -8,7 +8,9 @@ Během tohoto odborného bloku jsem se naučil pracovat v programu Adobe Premier
 
 ## Učení pomocí YouTube a Premiere Pro
 
+
 Velkou pomocí pro mě byly návody a videa na YouTube. Sledoval jsem videa zaměřená na Adobe Premiere Pro a různé techniky střihu. Díky těmto videím jsem se naučil nové postupy, které bych sám jen těžko objevil. Inspiraci jsem získával také sledováním videí od zkušených editorů, kteří ukazovali své pracovní postupy a tipy pro lepší střih.
+
 ![strih videa](../assets/images/Premierpro.png)
 ---
 
