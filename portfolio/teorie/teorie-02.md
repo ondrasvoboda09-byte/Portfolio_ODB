@@ -1,4 +1,4 @@
-# Teorie – Blok 2: Střih videa (DaVinci Resolve)
+# Teorie – Blok 2: Střih videa (Premier Pro)
 
 ## Co jsem se naučil
 
@@ -25,159 +25,99 @@ Další věcí, kterou jsem se naučil, bylo používání základních efektů 
 ---
 
 ```
-## Slovník pojmů
+## Slovníček
 
 ---
 
-**Timeline**  
+Timeline
 Časová osa, kde skládáš video a zvuk. Na timeline uspořádáváš jednotlivé klipy, obrázky a zvukové stopy podle času.
 
----
-
-**Sequence**  
+Sequence
 Konkrétní projektová sestava videa. Obsahuje uspořádání všech klipů, efektů a zvuků na timeline.
 
----
-
-**Clip**  
+Clip
 Video, obrázek nebo zvuk vložený do projektu. Základní stavební prvek každého videa.
 
----
-
-**Track**  
+Track
 Vrstva na timeline určená pro video nebo audio. Více stop umožňuje kombinovat několik záběrů nebo zvuků současně.
 
----
-
-**Playhead**  
+Playhead
 Ukazatel aktuální pozice ve videu. Zobrazuje místo, kde se právě nachází přehrávání nebo editace.
 
----
-
-**Keyframe**  
+Keyframe
 Bod na timeline, ve kterém se mění hodnota efektu nebo animace. Umožňuje vytvářet pohyb, změny velikosti či průhlednosti.
 
----
-
-**Effect Controls**  
+Effect Controls
 Panel obsahující nastavení efektů a vlastností vybraného klipu. Slouží k úpravě pozice, velikosti, průhlednosti a dalších parametrů.
 
----
-
-**Effects**  
+Effects
 Knihovna efektů a úprav, které lze aplikovat na video nebo zvuk. Pomáhají vylepšit vzhled či funkčnost záběru.
 
----
-
-**Transition (přechod)**  
+Transition (přechod)
 Plynulý přechod mezi dvěma klipy. Používá se pro změkčení střihu nebo zdůraznění změny času či místa.
 
----
-
-**Cut (střih)**  
+Cut (střih)
 Základní způsob spojení dvou záběrů bez použití přechodu. Nejčastěji používaná technika střihu.
 
----
-
-**Trim**  
+Trim
 Zkrácení začátku nebo konce klipu bez odstranění celého souboru z projektu.
 
----
-
-**Razor Tool**  
+Razor Tool
 Nástroj určený k rychlému rozdělení klipu na více částí přímo na timeline.
 
----
-
-**Opacity**  
+Opacity
 Průhlednost objektu nebo klipu. Nižší hodnota znamená větší průhlednost.
 
----
-
-**Scale**  
+Scale
 Změna velikosti objektu nebo videa. Umožňuje přiblížení nebo zmenšení záběru.
 
----
-
-**Position**  
+Position
 Určuje umístění objektu na obrazovce pomocí souřadnic.
 
----
-
-**Rotation**  
+Rotation
 Otočení objektu kolem jeho osy. Používá se pro úpravu orientace záběru nebo grafiky.
 
----
-
-**Frame Rate (FPS)**  
+Frame Rate (FPS)
 Počet snímků zobrazených za jednu sekundu videa. Vyšší FPS vytváří plynulejší pohyb.
 
----
-
-**Resolution (rozlišení)**  
+Resolution (rozlišení)
 Počet pixelů tvořících obraz videa. Například Full HD má rozlišení 1920 × 1080 pixelů.
 
----
-
-**Render**  
+Render
 Proces výpočtu efektů a úprav pro plynulé přehrávání nebo přípravu videa k exportu.
 
----
-
-**Export**  
+Export
 Finální uložení projektu do výsledného video souboru určeného ke sdílení nebo publikování.
 
----
-
-**Import**  
+Import
 Nahrání videozáznamů, obrázků nebo zvuků do projektu pro další zpracování.
 
----
-
-**Project**  
+Project
 Hlavní pracovní prostor obsahující všechny soubory, sekvence a nastavení daného videoprojektu.
 
----
-
-**Bin**  
+Bin
 Složka sloužící k organizaci souborů v projektu. Pomáhá udržovat přehled při práci s větším množstvím materiálů.
 
----
-
-**Audio**  
+Audio
 Zvuková stopa obsahující mluvené slovo, hudbu nebo zvukové efekty.
 
----
-
-**Video**  
+Video
 Obrazová stopa obsahující videozáznamy, obrázky nebo grafické prvky.
 
----
-
-**Marker**  
+Marker
 Značka umístěná na timeline pro poznámky, orientaci nebo označení důležitých míst ve videu.
 
----
-
-**Workspace**  
+Workspace
 Rozložení panelů a nástrojů programu přizpůsobené konkrétnímu typu práce.
 
----
-
-**Snap**  
+Snap
 Funkce automatického přichycení klipů k sobě nebo k určitým bodům na timeline pro přesnější střih.
 
----
-
-**Zoom**  
+Zoom
 Přiblížení nebo oddálení zobrazení timeline. Usnadňuje detailní i celkový pohled na projekt.
 
----
-
-**Drag**  
+Drag
 Tažení objektu myší z jednoho místa na druhé. Používá se při přesouvání klipů, efektů nebo souborů.
-
----
 ```
 
 
