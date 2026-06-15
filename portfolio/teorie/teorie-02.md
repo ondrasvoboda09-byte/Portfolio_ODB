@@ -184,8 +184,6 @@ Tažení objektu myší z jednoho místa na druhé. Používá se při přesouv�
 
 
 ## Zdroje
-
-- [https://www.blackmagicdesign.com/products/davinciresolve/training](https://www.blackmagicdesign.com/products/davinciresolve/training)
-- [https://www.youtube.com/@CaseyFaris](https://www.youtube.com/@CaseyFaris)
-- Murch, Walter: *In the Blink of an Eye* – přečetl jsem výňatky online, zajímavý pohled na filozofii střihu
-- [https://nofilmschool.com/](https://nofilmschool.com/) – články o technice natáčení
+- Youtube
+- AI
+- Premier Pro (tutorials)
