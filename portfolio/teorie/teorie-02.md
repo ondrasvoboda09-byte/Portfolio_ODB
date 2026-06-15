@@ -23,6 +23,7 @@ Nejvíce jsem se naučil při vytváření vlastních projektů. Pravidelně jse
 Další věcí, kterou jsem se naučil, bylo používání základních efektů a přechodů. Zkoušel jsem různé druhy přiblížení, pohybů obrazu a prolínaček mezi záběry. Také jsem se učil, jak pomocí efektů udělat video zajímavější a dynamičtější. Díky tomu moje videa působí profesionálněji a lépe se na ně dívá.
 
 ---
+![strih videa](../assets/images/nic.png)
 
 ```
 Slovníček
